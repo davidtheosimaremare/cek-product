@@ -1,0 +1,12 @@
+{
+    "rewrites": [
+        {
+            "source": "/api-accurate/:match*",
+            "destination": "https://zeus.accurate.id/:match*"
+        },
+        {
+            "source": "/(.*)",
+            "destination": "/index.html"
+        }
+    ]
+}
